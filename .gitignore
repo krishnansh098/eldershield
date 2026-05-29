@@ -1,0 +1,44 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Backend runtime state
+backend/scam_detection.db
+backend/*.log
+backend/.env
+
+# Android / Gradle
+mobile/.gradle/
+mobile/local.properties
+mobile/app/build/
+mobile/build/
+mobile/captures/
+mobile/.cxx/
+mobile/.externalNativeBuild/
+mobile/**/*.iml
+mobile/app/release/
+
+# Signing
+*.jks
+*.keystore
+google-services.json
+
+# Build outputs
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Local scratch
+chosen_port.txt
+_build_env.ps1
+*.local.ps1

@@ -1,0 +1,10 @@
+# Copy to local.properties and adjust as needed.
+# local.properties is git-ignored (contains your SDK path + secrets).
+
+# Android SDK path — Android Studio auto-fills this on first sync.
+# sdk.dir=C\:\\Users\\Dell\\AppData\\Local\\Android\\Sdk
+
+# Backend base URL overrides (consumed by app/build.gradle.kts).
+# 10.0.2.2 is the host loopback inside the Android emulator.
+ELDERSHIELD_BASE_URL_DEV=http://10.0.2.2:8000/
+ELDERSHIELD_BASE_URL_PROD=https://api.eldershield.ai/

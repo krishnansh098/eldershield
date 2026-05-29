@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DEBUG ONLY. Overrides the strict main config when building debug variants.
+  Allows cleartext HTTP to any host (LAN IPs used for beta testing) and trusts
+  user-installed CAs (for tools like Charles proxy). Never shipped in release.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

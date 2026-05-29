@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ElderShield</string>
+    <string name="app_tagline">Your calm digital guardian</string>
+
+    <!-- Welcome -->
+    <string name="welcome_title">ElderShield</string>
+    <string name="welcome_subtitle">A calm digital guardian against scams, fake messages, and suspicious links.</string>
+    <string name="welcome_cta">Get started</string>
+    <string name="welcome_disclaimer">We use your phone number only to keep you signed in. We never share it.</string>
+
+    <!-- Phone entry -->
+    <string name="phone_title">Your phone number</string>
+    <string name="phone_subtitle">We\'ll send you a 6-digit code to confirm it\'s really you.</string>
+    <string name="phone_hint">10-digit mobile number</string>
+    <string name="phone_send_code">Send me a code</string>
+    <string name="phone_privacy_note">By continuing you agree to our terms and that ElderShield can send you a one-time verification code.</string>
+
+    <!-- OTP entry -->
+    <string name="otp_title">Enter the code</string>
+    <string name="otp_sent_to">We sent a 6-digit code to %1$s</string>
+    <string name="otp_wrong_number">Wrong number? Edit it</string>
+    <string name="otp_hint">6-digit code</string>
+    <string name="otp_verify">Verify</string>
+    <string name="otp_resend">Send a new code</string>
+    <string name="otp_resend_in">Send a new code (%1$ds)</string>
+
+    <!-- Home -->
+    <string name="home_greeting">You\'re protected.</string>
+    <string name="home_subtitle">Tap below to check any suspicious message or link.</string>
+    <string name="home_check_message">Check a message</string>
+    <string name="home_check_link">Check a link</string>
+    <string name="home_recent_activity">Recent activity</string>
+    <string name="home_no_activity">Nothing to worry about yet.</string>
+
+    <!-- Scan -->
+    <string name="scan_title">Check a message</string>
+    <string name="scan_sender_label">From (optional)</string>
+    <string name="scan_sender_hint">Phone, sender ID, or email — e.g. VM-HDFCBK</string>
+    <string name="scan_message_label">Message</string>
+    <string name="scan_paste_hint">Paste the message you received here…</string>
+    <string name="scan_analyze">Analyze</string>
+    <string name="scan_analyzing">Looking it over…</string>
+
+    <!-- URL check -->
+    <string name="url_title">Check a link</string>
+    <string name="url_subtitle">Paste any web address you\'re unsure about and we\'ll tell you if it\'s safe.</string>
+    <string name="url_hint">https://example.com</string>
+    <string name="url_check_button">Check this link</string>
+    <string name="url_checking">Checking…</string>
+
+    <!-- Risk levels -->
+    <string name="risk_safe">Safe</string>
+    <string name="risk_suspicious">Be careful</string>
+    <string name="risk_dangerous">Danger</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">You appear to be offline.</string>
+</resources>
